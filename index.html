@@ -199,6 +199,7 @@
     }
     .nav-cta:hover {
       background: #3578b0;
+      text-decoration: none;
     }
 
     /* Hero */
@@ -260,8 +261,7 @@
       color: white;
       font-size: .94rem;
     }
-    .contact .primary-link,
-    .cta-btn {
+    .contact .primary-link {
       display: inline-block;
       padding: 10px 16px;
       border: 1px solid rgba(255,255,255,.55);
@@ -271,17 +271,15 @@
       color: white;
       transition: background 0.15s ease;
     }
-    .contact .primary-link:hover,
-    .cta-btn:hover {
+    .contact .primary-link:hover {
       background: rgba(255,255,255,0.12);
       text-decoration: none;
     }
-    .cta-btn.solid {
-      background: #2d6a9f;
-      border-color: #2d6a9f;
-    }
-    .cta-btn.solid:hover {
-      background: #3578b0;
+    .email-plain {
+      color: #e0eaf2;
+      font-size: 0.98rem;
+      font-weight: 500;
+      user-select: all;
     }
 
     /* Main content */
@@ -428,12 +426,30 @@
       text-align: center;
     }
     .mid-cta p {
-      margin: 0 0 16px;
+      margin: 0 0 8px;
       font-size: 1.1rem;
       color: #e0eaf2;
     }
-    .mid-cta .cta-btn {
-      margin: 0 6px 8px;
+    .mid-cta .email-display {
+      margin: 0 0 18px;
+      font-size: 1.05rem;
+      color: #fff;
+      font-weight: 500;
+      user-select: all;
+    }
+    .mid-cta .primary-link {
+      display: inline-block;
+      padding: 11px 18px;
+      border: 1px solid rgba(255,255,255,.55);
+      border-radius: 6px;
+      font-weight: 650;
+      color: white;
+      background: #2d6a9f;
+      border-color: #2d6a9f;
+    }
+    .mid-cta .primary-link:hover {
+      background: #3578b0;
+      text-decoration: none;
     }
 
     /* Footer */
@@ -499,7 +515,7 @@
       }
       time { white-space: normal; }
       .nav-links {
-        display: none; /* keep brand + CTA on small screens; full nav can be expanded later if desired */
+        display: none;
       }
       .site-nav .wrap {
         justify-content: space-between;
@@ -510,8 +526,7 @@
       .wrap { width: min(calc(100% - 28px), var(--max)); }
       h1 { font-size: 2.15rem; }
       .role-line { font-size: 1.05rem; }
-      .contact .primary-link,
-      .cta-btn {
+      .contact .primary-link {
         padding: 11px 14px;
         font-size: 0.95rem;
       }
@@ -531,7 +546,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#location">Location</a></li>
-        <li><a class="nav-cta" href="mailto:al.monteiro.tx@gmail.com">Contact</a></li>
+        <li><a class="nav-cta" href="https://www.linkedin.com/in/al-monteiro-usa-tx-it-projectmanager9726933111" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
       </ul>
     </div>
   </nav>
@@ -548,11 +563,10 @@
           intelligence and systems integration.
         </p>
         <div class="contact">
-          <a href="mailto:al.monteiro.tx@gmail.com">al.monteiro.tx@gmail.com</a>
+          <span class="email-plain">al.monteiro.tx@gmail.com</span>
           <a href="tel:+19726933111">(972) 693-3111</a>
           <a class="primary-link" href="https://www.linkedin.com/in/al-monteiro-usa-tx-it-projectmanager9726933111" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
           <a class="primary-link" href="https://github.com/al-monteiro-tx" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-          <a class="cta-btn solid" href="mailto:al.monteiro.tx@gmail.com?subject=Opportunity%20Discussion">Contact Me</a>
         </div>
       </div>
       <img
@@ -787,11 +801,11 @@
         </article>
       </section>
 
-      <!-- Mid-page CTA -->
+      <!-- Mid-page CTA - LinkedIn focused -->
       <div class="mid-cta">
         <p>Open to full-time and long-term contract opportunities in Technical Program Management and Senior IT Project Management.</p>
-        <a class="cta-btn solid" href="mailto:al.monteiro.tx@gmail.com?subject=Opportunity%20Discussion">Email Al Monteiro</a>
-        <a class="cta-btn" href="https://www.linkedin.com/in/al-monteiro-usa-tx-it-projectmanager9726933111" target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a>
+        <p class="email-display">Email: al.monteiro.tx@gmail.com</p>
+        <a class="primary-link" href="https://www.linkedin.com/in/al-monteiro-usa-tx-it-projectmanager9726933111" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
       </div>
 
       <section id="education" aria-labelledby="education-title">
@@ -850,7 +864,7 @@
         <p>© 2026 Al Monteiro · Senior Technical Program Manager · Dallas-Fort Worth / Remote U.S.</p>
         <p class="footer-meta">Last updated: December 2026</p>
         <p>
-          <a href="mailto:al.monteiro.tx@gmail.com">al.monteiro.tx@gmail.com</a> ·
+          al.monteiro.tx@gmail.com ·
           <a href="tel:+19726933111">(972) 693-3111</a> ·
           <a href="https://www.linkedin.com/in/al-monteiro-usa-tx-it-projectmanager9726933111" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
           <a href="https://github.com/al-monteiro-tx" target="_blank" rel="noopener noreferrer">GitHub</a>
