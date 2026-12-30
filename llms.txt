@@ -1,0 +1,13 @@
+# Al Monteiro Portfolio
+# Senior Technical Program Manager | Senior Technical Project Manager | Senior IT Project Manager | Dallas Texas
+
+## Welcome
+End-to-end technology project delivery across enterprise applications, CRM modernization, SDLC, data migration, cloud enablement, business intelligence and systems integration.
+
+## Key Pages
+- Homepage: https://al-monteiro-tx.github.io/
+- Professional Summary: https://al-monteiro-tx.github.io/#professional-summary
+- Core Skills: https://al-monteiro-tx.github.io/#core-skills
+- Recent Experience: https://al-monteiro-tx.github.io/#professional-experience
+- Verizon BI Transformation: https://al-monteiro-tx.github.io/#technical-project-manager-bi-analytics-transformation
+- ... (add every Markdown page)
